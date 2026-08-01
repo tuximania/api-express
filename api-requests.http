@@ -1,0 +1,41 @@
+### GET root
+GET http://localhost:3000/
+
+### GET all students
+GET http://localhost:3000/students
+
+### GET student by id
+GET http://localhost:3000/students/1
+
+### POST create a student
+POST http://localhost:3000/students
+Content-Type: application/json
+
+{
+  "firstName": "Ana",
+  "lastName": "García",
+  "age": 21,
+  "email": "ana@email.com",
+  "phone": "+503 7000 3333",
+  "address": { "country": "El Salvador", "city": "Soyapango" },
+  "isActive": true,
+  "courses": ["Programación", "Diseño"]
+}
+
+### PUT update student
+PUT http://localhost:3000/students/1
+Content-Type: application/json
+
+{
+  "firstName": "Juan",
+  "lastName": "Pérez",
+  "age": 22,
+  "email": "juan.perez@email.com",
+  "phone": "+503 7000 0000",
+  "address": { "country": "El Salvador", "city": "San Salvador" },
+  "isActive": true,
+  "courses": ["Matemáticas", "Programación"]
+}
+
+### DELETE student
+DELETE http://localhost:3000/students/1

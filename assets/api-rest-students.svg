@@ -1,0 +1,22 @@
+<svg width="900" height="420" viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de una API REST de estudiantes">
+  <rect width="900" height="420" rx="24" fill="#f8fafc"/>
+  <rect x="60" y="80" width="220" height="240" rx="18" fill="#2563eb"/>
+  <text x="170" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="white" font-weight="700">Cliente</text>
+  <text x="170" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#dbeafe">HTTP requests</text>
+  <text x="170" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#dbeafe">GET / POST / PUT / DELETE</text>
+
+  <rect x="340" y="80" width="220" height="240" rx="18" fill="#0f766e"/>
+  <text x="450" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="white" font-weight="700">Express API</text>
+  <text x="450" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ccfbf1">/students</text>
+  <text x="450" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ccfbf1">/students/:id</text>
+  <text x="450" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ccfbf1">JSON + status codes</text>
+
+  <rect x="620" y="80" width="220" height="240" rx="18" fill="#7c3aed"/>
+  <text x="730" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="white" font-weight="700">Datos</text>
+  <text x="730" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ede9fe">Array en memoria</text>
+  <text x="730" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ede9fe">Estudiantes</text>
+  <text x="730" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ede9fe">Sin base de datos</text>
+
+  <path d="M280 200 L340 200" stroke="#64748b" stroke-width="4" fill="none"/>
+  <path d="M560 200 L620 200" stroke="#64748b" stroke-width="4" fill="none"/>
+</svg>

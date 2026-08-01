@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "firstName": "Juan",
+    "lastName": "P�rez",
+    "age": 22,
+    "email": "juan.perez@email.com",
+    "phone": "+503 7000 1111",
+    "address": {
+      "country": "El Salvador",
+      "city": "San Salvador"
+    },
+    "isActive": true,
+    "courses": [
+      "Matem�ticas",
+      "Programaci�n"
+    ]
+  },
+  {
+    "id": 2,
+    "firstName": "Ana",
+    "lastName": "López",
+    "age": 22,
+    "email": "ana.lopez@email.com",
+    "phone": "+503 7000 1111",
+    "address": {
+      "country": "El Salvador",
+      "city": "Santa Ana"
+    },
+    "isActive": true,
+    "courses": [
+      "Diseño",
+      "Algoritmos"
+    ]
+  },
+  {
+    "id": 3,
+    "firstName": "Carlos",
+    "lastName": "Mendoza",
+    "age": 19,
+    "email": "carlos.mendoza@email.com",
+    "phone": "+503 7000 2222",
+    "address": {
+      "country": "El Salvador",
+      "city": "San Miguel"
+    },
+    "isActive": false,
+    "courses": [
+      "Redes",
+      "Bases de Datos"
+    ]
+  },
+  {
+    "id": 4,
+    "firstName": "Carlos",
+    "lastName": "Mendoza",
+    "age": 24,
+    "email": "carlos.mendoza@email.com",
+    "phone": "+503 7000 1111",
+    "address": {
+      "country": "El Salvador",
+      "city": "Santa Ana"
+    },
+    "isActive": true,
+    "courses": [
+      "Programación",
+      "Base de Datos"
+    ]
+  },
+  {
+    "id": 5,
+    "firstName": "Roberto",
+    "lastName": "Vasquez",
+    "age": 35,
+    "email": "rvasquez@email.com",
+    "phone": "+503 7729 7594",
+    "address": {
+      "country": "El Salvador",
+      "city": "Santa tecla"
+    },
+    "isActive": true,
+    "courses": [
+      "Programaci�n",
+      "Dise�o"
+    ]
+  }
+]
